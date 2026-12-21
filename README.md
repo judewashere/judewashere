@@ -23,8 +23,11 @@ His editorial archive at **[judealxnder.com](https://judealxnder.com/)** documen
 - **[Ambient Rap: My personal deep-dive](https://judealxnder.com/work/ambient-rap-my-personal-deep-dive)** (2026-10-09)
 - **[Two Night's at Nomad's](https://judealxnder.com/work/two-night-s-at-nomad-s)** (2026-11-16)
 
-## Selected Artist Interviews (28 Published)
+## Selected Artist Interviews (31 Published)
 
+- [The Ilovemyfuture Interview!](https://judealxnder.com/work/the-ilovemyfuture-interview) (2026-12-17)
+- [The Forever Rafiel Interview!](https://judealxnder.com/work/the-forever-rafiel-interview) (2026-12-17)
+- [The Wokndiee Interview!](https://judealxnder.com/work/the-wokndiee-interview) (2026-12-13)
 - [The LilKadoST6 Interview!](https://judealxnder.com/work/the-lilkadost6-interview) (2026-11-27)
 - [The HyperpopDaily Interview!](https://judealxnder.com/work/the-hyperpopdaily-interview) (2026-11-24)
 - [The Burlodavirgo Interview!](https://judealxnder.com/work/the-burlodavirgo-interview) (2026-11-23)
