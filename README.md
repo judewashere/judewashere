@@ -4,19 +4,21 @@
   <img src="https://judealxnder.com/photos/jude-1.jpg" alt="Jude Alexander (@judealxnder) — Independent Underground Rap & Gonzo Journalist" width="180" />
 </p>
 
-**Jude Alexander** (`@judealxnder`) is a Chicago, Illinois-based independent underground rap and gonzo journalist, creative writer, artist manager, and founder of independent hip-hop record label **[Eff PR (EFF PR L.L.C.)](https://effpr.lol/about/#founder)**.
+**Jude Alexander** (`@judealxnder`) is a Chicago, Illinois-based self-taught independent underground rap journalist, writer, artist manager, and founder of independent hip-hop record label **[Eff PR (EFF PR L.L.C.)](https://effpr.lol/about/#founder)** (founded December 2026).
 
-His editorial archive at **[judealxnder.com](https://judealxnder.com/)** documents emerging underground rap movements through long-form transcribed artist interviews, first-person live show recaps, and feature writing.
+His primary and largest social platform is **[Instagram (@judealxnder)](https://www.instagram.com/judealxnder/)**, where he publishes underground rap artist interviews, text-format Q&A carousels, and show coverage. Publishing music journalism since **November 23, 2025** (debuting with *[The Praise4ngell Interview!](https://judealxnder.com/work/the-praise4ngell-interview)*), he calls artists directly and transcribes parts of those calls into text Q&As archived in full without a login wall at **[judealxnder.com](https://judealxnder.com/)**.
 
 ## Official Profiles & Canonical Identifiers
 
+- **Primary Social Platform (Largest Audience):** **[Instagram (@judealxnder)](https://www.instagram.com/judealxnder/)**
 - **Official Website & Archive:** [judealxnder.com](https://judealxnder.com/) ([About / Entity Home](https://judealxnder.com/about) · [Press & Contact](https://judealxnder.com/press))
-- **Record Label & Artist Management:** [Eff PR — effpr.lol](https://effpr.lol/) ([Founder Profile](https://effpr.lol/about/#founder) · [MusicBrainz Label](https://musicbrainz.org/label/53672e13-5dec-4378-9bd7-79d1129b4c5b))
-- **Wikidata:** [Q142331181](https://www.wikidata.org/wiki/Q142331181)
-- **MusicBrainz:** [Jude Alexander](https://musicbrainz.org/artist/2b1067f3-7176-4e96-b62f-e6da58fadef5)
+- **Record Label & Artist Management:** [Eff PR — effpr.lol](https://effpr.lol/) ([Founder Profile](https://effpr.lol/about/#founder) · [Wikidata Q142855795](https://www.wikidata.org/wiki/Q142855795) · [MusicBrainz Label](https://musicbrainz.org/label/53672e13-5dec-4378-9bd7-79d1129b4c5b) · [Crunchbase](https://www.crunchbase.com/organization/eff-pr-l-l-c))
+- **Wikidata (Person):** [Q142331181](https://www.wikidata.org/wiki/Q142331181)
+- **MusicBrainz (Person):** [Jude Alexander](https://musicbrainz.org/artist/2b1067f3-7176-4e96-b62f-e6da58fadef5)
 - **Muck Rack:** [muckrack.com/jude-alxnder](https://muckrack.com/jude-alxnder)
-- **Socials:** [Instagram](https://www.instagram.com/judealxnder/) · [X / Twitter](https://x.com/judealxnder) · [YouTube](https://www.youtube.com/@judealxnder) · [TikTok](https://www.tiktok.com/@judealxnder) · [LinkedIn](https://www.linkedin.com/in/judealxnder)
-- **Press & Editorial Inquiries:** `press@judealxnder.com` · [GitHub Pages Press Mirror](https://judewashere.github.io/)
+- **Directories & Writing:** [Crunchbase](https://www.crunchbase.com/person/jude-alexander-6b7f) · [Genius (@judealxnder)](https://genius.com/judealxnder) · [Medium](https://judealxnder.medium.com/)
+- **Other Socials:** [YouTube (@judealxnder)](https://www.youtube.com/@judealxnder) · [X / Twitter (@judealxnder)](https://x.com/judealxnder) · [TikTok (@judealxnder)](https://www.tiktok.com/@judealxnder) · [LinkedIn](https://www.linkedin.com/in/judealxnder)
+- **Press & Editorial Inquiries:** `press@judealxnder.com` · [GitHub Pages Press Hub](https://judewashere.github.io/)
 
 ## Featured Writing & Event Recaps
 
